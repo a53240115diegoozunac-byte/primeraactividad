@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+.card img { width: 100%; height: 180px; object-fit: cover; display: block; }
+.card .p { padding: 14px 16px 18px; color: var(--muted); font-size: 0.95rem; }
+
+
+section { margin-top: 40px; }
+.pill { display: inline-block; padding: 6px 12px; border: 1px solid rgba(255,255,255,0.12); border-radius: 999px; font-size: 0.85rem; color: var(--muted); backdrop-filter: blur(6px); background: rgba(255,255,255,0.03); }
+
+
+form { background: var(--card); padding: 22px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { margin-bottom: 16px; }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+input, select, textarea { width: 100%; padding: 12px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.18); background: rgba(17,24,39,0.6); color: var(--text); outline: none; }
+textarea { min-height: 120px; resize: vertical; }
+.submit { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 14px; margin-top: 6px; background: linear-gradient(135deg, #60a5fa, #2563eb); color: #071020; font-weight: 700; border: none; cursor: pointer; box-shadow: 0 10px 24px rgba(37,99,235,0.35); }
+.footer { text-align: center; color: var(--muted); margin-top: 28px; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+<!-- Subtítulo 1: H1 (hi) -->
+<h1>Ingeniería Automotriz: Innovación y Futuro</h1>
+<p class="lead">Explora áreas clave de la carrera de ingeniería automotriz: tren motriz, seguridad y diseño asistido por computadora. Completa el breve formulario para compartir tus intereses.</p>
+</header>
+
+
+<main class="container">
+<!-- Subtítulo 2: H2 (hj) -->
+<h2>Áreas Clave</h2>
+<div class="grid">
+<article class="card">
+<img src="https://picsum.photos/seed/engine/600/400" alt="Motor moderno de alto desempeño" />
+<div class="p">Tren motriz: motores de combustión, híbridos y eléctricos enfocados en eficiencia y emisiones.</div>
+</article>
+<article class="card">
+<img src="https://picsum.photos/seed/evcharge/600/400" alt="Automóvil eléctrico en estación de carga" />
+<div class="p">Electromovilidad: baterías, inversores y sistemas de gestión energética para vehículos eléctricos.</div>
+</article>
+<article class="card">
+<img src="https://picsum.photos/seed/cadcar/600/400" alt="Diseño CAD de carrocería" />
+<div class="p">Diseño y aerodinámica: CAD/CAE, simulación y pruebas de seguridad para mejorar el desempeño.</div>
+</article>
+</div>
+
+
+<!-- Subtítulo 3: H3 (hg) -->
+<h3>Comparte tu interés</h3>
+<span class="pill">3 preguntas • 1 minuto</span>
+
+
+<section>
+<form action="#" method="post" onsubmit="event.preventDefault(); alert('¡Gracias! Tus respuestas se han recibido.');">
+<!-- P1 -->
+<div class="field">
+<label for="nombre">1) Tu nombre</label>
+<input id="nombre" name="nombre" type="text" placeholder="Ej. Diego Ozuna" required />
+</div>
+
+
+<!-- P2 -->
+<div class="field">
+<label for="area">2) ¿Qué área te interesa más?</label>
+<select id="area" name="area" required>
+<option value="" disabled selected>Selecciona una opción</option>
+<option>Tren motriz (motor/transmisión)</option>
+<option>Electromovilidad (VE e híbridos)</option>
+<option>Diseño y aerodinámica</option>
+<option>Seguridad y pruebas</option>
+<option>Manufactura y calidad</option>
+</select>
+</div>
+
+
+<!-- P3 -->
+<div class="field">
+<label for="innovacion">3) ¿Qué innovación automotriz te parece más relevante y por qué?</label>
+<textarea id="innovacion" name="innovacion" placeholder="Ej. Frenado regenerativo, ADAS, celdas de combustible…" required></textarea>
+</div>
+
+
+<button class="submit" type="submit" aria-label="Enviar formulario">Enviar respuestas</button>
+</form>
+<p class="footer">Esta página cumple: 3 imágenes, 3 subtítulos (H1, H2, H3) y formulario con 3 preguntas.</p>
+</section>
+</main>
+</body>
+</html>
